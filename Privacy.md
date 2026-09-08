@@ -96,7 +96,6 @@
 |---------|------|--------------|---------|
 | Google AdMob | 展示广告 | 广告 ID（AAID/IDFA）、IP 地址、设备型号、系统版本、广告交互数据 | https://policies.google.com/privacy |
 | Sentry | 崩溃报告与性能监控 | 崩溃堆栈、设备型号、OS 版本、应用版本、启动时间 | https://sentry.io/privacy/ |
-| Apple Notification Service (iOS) | 本地通知推送 | 设备令牌（Device Token），仅用于推送通知，不涉及个人信息 | https://www.apple.com/legal/privacy/ |
 
 建议您查阅上述第三方的隐私政策以了解其数据处理方式。
 
@@ -158,9 +157,5 @@
 如您对本隐私政策有任何疑问、意见或投诉，欢迎通过以下方式与我们沟通：
 
 - **邮箱：** x402162095@163.com
-- **应用内反馈路径：** 设置 → 意见反馈
 
 我们将在收到请求后的 **15个工作日内** 予以回复。
-
-
-（完）
